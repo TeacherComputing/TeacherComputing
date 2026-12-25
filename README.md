@@ -11,12 +11,12 @@ em pequenos projetos para aprender programando.
 ## 🚀 Projeto em destaque
 
 **[Tecnologia e Programação](https://github.com/TeacherComputing/Tecnologia-e-Programa-o-)**
-— conteúdos sobre segurança digital e 13 pequenos projetos comentados
+— conteúdos sobre segurança digital e 14 pequenos projetos comentados
 para aulas, em três linguagens:
 
 - 🐍 **Python** — calculadora de médias, gerador de senhas seguras,
-  conversor de temperaturas, quiz de informática e contador de
-  vogais e palavras
+  conversor de temperaturas, quiz de informática, contador de
+  vogais e palavras e conversor de moedas
 - 🌐 **JavaScript** — calculadora de IMC, relógio digital e jogo
   pedra, papel e tesoura (abrem direto no navegador)
 - ⚙️ **C++** — tabuada interativa, jogo da adivinhação, cadastro de
